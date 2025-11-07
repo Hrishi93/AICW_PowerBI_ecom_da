@@ -83,16 +83,6 @@ This analysis helps HR teams to:
 
 ---
 
-## 📂 File Contents
-
-| File Name                   | Description                       |
-| --------------------------- | --------------------------------- |
-| `Attrition_Analysis.pbix`   | Power BI report file              |
-| `HR_Employee_Attrition.csv` | Dataset used for analysis         |
-| `README.md`                 | Project documentation (this file) |
-
----
-
 ## 🧩 Future Enhancements
 
 * Add **predictive modeling** for attrition using Power BI & Python integration
